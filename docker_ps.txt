@@ -1,0 +1,6 @@
+﻿CONTAINER ID   IMAGE                  COMMAND                  CREATED          STATUS                    PORTS                                                             NAMES
+39661a096042   p2-app                 "streamlit run app.p…"   11 minutes ago   Up 11 minutes             0.0.0.0:8501->8501/tcp, [::]:8501->8501/tcp                       p2-app
+a5acc0e748f2   postgres:17            "docker-entrypoint.s…"   11 minutes ago   Up 11 minutes (healthy)   0.0.0.0:5433->5432/tcp, [::]:5433->5432/tcp                       p2-postgres
+31e508a32b99   qdrant/qdrant:latest   "./entrypoint.sh"        11 minutes ago   Up 11 minutes             0.0.0.0:6333->6333/tcp, [::]:6333->6333/tcp                       p2-qdrant
+288ec69bdbe2   pgsty/silo:latest      "/usr/bin/docker-ent…"   11 minutes ago   Up 11 minutes             0.0.0.0:9000-9001->9000-9001/tcp, [::]:9000-9001->9000-9001/tcp   p2-minio
+acbdd2340e86   ollama/ollama:latest   "/bin/ollama serve"      11 minutes ago   Up 11 minutes             0.0.0.0:11434->11434/tcp, [::]:11434->11434/tcp                   p2-ollama
